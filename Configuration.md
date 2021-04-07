@@ -1,0 +1,28 @@
+# Bot Configuration Options
+Found in /config/config.py
+
+## Global Settings
+
+`BOT_TOKEN`
+- Your bot's authentication token for connecting to discord. Do not share this with anyone.
+
+`SPOTIFY_ID & SPOTIFY_SECRET`
+- Your bot's authentication tokens for connecting to Spotify. Do not share this with anyone.
+
+`BOT_PREFIX`
+- The command prefix your bot will use
+
+`EMBED_COLOR`
+- Setting for embed color. Use a color hex picker to get your value and replace after'0x' with desired hex code ex. `'#ff0188' >> '0xff0188'`
+
+`SUPPORTED_EXTENSIONS`
+- Setting for supported file types. Most common formats are included by default.
+
+`MAX_SONG_PRELOAD`
+- Setting for the maximum amount of songs to preload and show in the queue command. Maximum value of 25.
+
+`COOKIE_PATH`
+- The path to the cookies.txt file the bot will use when making web requests. 
+
+`MAX_HISTORY_LENGTH`
+- Setting for the maximum amount of songs to store in history.
