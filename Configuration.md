@@ -1,5 +1,5 @@
 # Bot Configuration Options
-Found in /config/config.py
+Found in `/config/config.py`
 
 ## Global Settings
 
