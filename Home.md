@@ -2,6 +2,8 @@
 
 Please check the available pages before creating an issue. This wiki expands on and documents some features not listed in the readme. Feel free to recommend page suggestions.
 
+My discord: BingoDingo#0001
+
 ## FAQ
 
 > Am I free to modify and make my own bot with this project?
