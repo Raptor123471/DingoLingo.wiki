@@ -4,7 +4,7 @@ Found in `/config/config.py`
 ## Global Settings
 
 `BOT_TOKEN`
-- Your bot's authentication token for connecting to discord. Do not share this with anyone.
+- Your bot's authentication token for connecting to Discord. Do not share this with anyone.
 
 `SPOTIFY_ID & SPOTIFY_SECRET`
 - Your bot's authentication tokens for connecting to Spotify. Do not share this with anyone.
