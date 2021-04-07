@@ -1,3 +1,20 @@
-## Welcome to the DingoLingo wiki!
+# Welcome to the DingoLingo wiki!
 
-Please check the available pages before creating an issue.
+Please check the available pages before creating an issue. This wiki expands on and documents some features not listed in the readme. Feel free to recommend page suggestions.
+
+## FAQ
+
+> Am I free to modify and make my own bot with this project?
+
+Yes. This project uses a GPL-3.0 License.
+
+
+> Can you add xxx feature?
+
+Probably. If I feel it fits within the projects goals and is a useful improvement I will likely add it.
+
+> How often does this project get updated?
+
+With the exception of emergency patches, feature updates are infrequent but large. I can only do so much alone.
+
+
