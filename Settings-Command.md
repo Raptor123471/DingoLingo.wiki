@@ -6,7 +6,7 @@ Backup this file before an update to prevent loss of your settings.
 ## Command Usage
 `$settings setting_name value`
 
-Replace with your set command prefix
+Replace with your set command prefix. Aliases include `$setting` and `$set`
 
 ## Setting Details
 
