@@ -21,6 +21,19 @@ Found in `/config/config.py`
 `MAX_SONG_PRELOAD`
 - Setting for the maximum amount of songs to preload and show in the queue command. Maximum value of 25.
 
+`GLOBAL_DISABLE_AUTOJOIN_VC`
+- Disable the VC autojoin entirely and prevent per guild setting change. True/False
+
+`VC_TIMEOUT`
+- The VC timeout (seconds) Integer value
+
+`VC_TIMOUT_DEFAULT`
+- The default guild template setting for VC timeout. True/False (True= yes, timeout False= no timeout)
+
+`ALLOW_VC_TIMEOUT_EDIT`
+- Allow or disallow the per guild setting change. True/False
+
+
 `COOKIE_PATH`
 - The path to the cookies.txt file the bot will use when making web requests. 
 
