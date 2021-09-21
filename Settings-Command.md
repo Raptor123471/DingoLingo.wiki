@@ -38,3 +38,7 @@ Replace with your set command prefix. Aliases include `$setting` and `$set`
 `default_volume`
 - The default volume setting
 - Given value must be a valid number 0-100
+
+`vc_timeout`
+- Enable or disable the VC timeout feature
+- Given value must be `true` or `false`.
