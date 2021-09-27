@@ -19,4 +19,7 @@ Probably. If I feel it fits within the projects goals and is a useful improvemen
 
 With the exception of emergency patches, feature updates are infrequent but large. I can only do so much alone.
 
+> How do I get the bot to play 18+ videos?
+See https://github.com/Raptor123471/DingoLingo/issues/50
+
 
