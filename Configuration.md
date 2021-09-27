@@ -43,4 +43,4 @@ Found in `/config/config.py`
 ## Custom Cookies
 Found in `\config\cookies\cookies.txt`
 
-The default cookies file used when performing searches and loading content. If you are having trouble loading a site, export the cookies from your web browser and paste the export contents in this file.
+The default cookies file used when performing searches and loading content. If you are having trouble loading a site, export the cookies from your web browser and paste the export contents in this file. Restart the bot.
