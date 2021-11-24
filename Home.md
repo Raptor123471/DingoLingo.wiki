@@ -21,6 +21,6 @@ With the exception of emergency patches, feature updates are infrequent but larg
 
 > How do I get the bot to play 18+ videos?
 
-See https://github.com/Raptor123471/DingoLingo/issues/50
+See https://github.com/Raptor123471/DingoLingo/issues/50 & https://github.com/Raptor123471/DingoLingo/wiki/Configuration#custom-cookies
 
 
